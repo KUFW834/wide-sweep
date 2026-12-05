@@ -1,0 +1,782 @@
+{
+  "category": "降噪耳机",
+  "mode": "standard",
+  "created": "2026-12-05",
+  "budget": {
+    "min": 300,
+    "max": 3500
+  },
+  "bands": [
+    {
+      "label": "300-940",
+      "min": 300,
+      "max": 940
+    },
+    {
+      "label": "940-1580",
+      "min": 940,
+      "max": 1580
+    },
+    {
+      "label": "1580-2220",
+      "min": 1580,
+      "max": 2220
+    },
+    {
+      "label": "2220-2860",
+      "min": 2220,
+      "max": 2860
+    },
+    {
+      "label": "2860-3500",
+      "min": 2860,
+      "max": 3500
+    }
+  ],
+  "scenarios": [
+    "通勤",
+    "降噪",
+    "通话",
+    "音质",
+    "游戏"
+  ],
+  "brands": [
+    "Sony",
+    "Bose",
+    "Apple",
+    "Sennheiser",
+    "漫步者",
+    "华为",
+    "Anker",
+    "JBL",
+    "Beats",
+    "Nothing",
+    "小米",
+    "1MORE",
+    "OPPO",
+    "vivo",
+    "荣耀"
+  ],
+  "rounds": [
+    {
+      "n": 1,
+      "date": "2026-12-05",
+      "queries": [
+        "2026 降噪耳机 推荐 横评 排行榜",
+        "best noise cancelling headphones 2026 review"
+      ],
+      "added": 24,
+      "total": 24
+    },
+    {
+      "n": 2,
+      "date": "2026-12-05",
+      "queries": [
+        "游戏 降噪耳机 低延迟 推荐 2026",
+        "Soundcore 1MORE OPPO vivo 荣耀 降噪耳机 评测 推荐",
+        "降噪耳机 差评 翻车 退货 品控 真实体验"
+      ],
+      "added": 11,
+      "total": 35
+    },
+    {
+      "n": 3,
+      "date": "2026-12-05",
+      "queries": [
+        "500元以内 降噪耳机 性价比 推荐 2026"
+      ],
+      "added": 4,
+      "total": 39
+    },
+    {
+      "n": 4,
+      "date": "2026-12-05",
+      "queries": [
+        "运动 骨传导 降噪 耳机 推荐 2026 跑步"
+      ],
+      "added": 4,
+      "total": 43
+    }
+  ],
+  "candidates": [
+    {
+      "model": "Sony WH-1000XM6",
+      "brand": "Sony",
+      "price": 2999.0,
+      "currency": "CNY",
+      "band": "2860-3500",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.rtings.com/headphones/reviews/best/by-feature/noise-cancelling",
+        "https://www.nytimes.com/wirecutter/reviews/best-noise-cancelling-headphones/"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Sony WH-1000XM5",
+      "brand": "Sony",
+      "price": 1899.0,
+      "currency": "CNY",
+      "band": "1580-2220",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Sony WH-1000XM4",
+      "brand": "Sony",
+      "price": 1399.0,
+      "currency": "CNY",
+      "band": "940-1580",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.audiophileon.com/news/best-noise-cancelling-headphones"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Sony WF-1000XM6",
+      "brand": "Sony",
+      "price": 1899.0,
+      "currency": "CNY",
+      "band": "1580-2220",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.pcmag.com/picks/the-best-noise-cancelling-headphones"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Sony WF-C710N",
+      "brand": "Sony",
+      "price": 799.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://www.whathifi.com/best-buys/best-cheap-noise-cancelling-headphones"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Bose QuietComfort Ultra 2",
+      "brand": "Bose",
+      "price": 3199.0,
+      "currency": "CNY",
+      "band": "2860-3500",
+      "scenario": [
+        "通勤",
+        "降噪",
+        "通话"
+      ],
+      "sources": [
+        "https://www.stuff.tv/features/best-noise-cancelling-headphones",
+        "https://www.techradar.com/au/news/audio/portable-audio/best-noise-cancelling-headphones-1280490"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Bose QuietComfort Ultra Earbuds 2",
+      "brand": "Bose",
+      "price": 2299.0,
+      "currency": "CNY",
+      "band": "2220-2860",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.cnn.com/cnn-underscored/reviews/the-best-noise-canceling-headphones"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Bose QuietComfort 45",
+      "brand": "Bose",
+      "price": 1799.0,
+      "currency": "CNY",
+      "band": "1580-2220",
+      "scenario": [
+        "通话",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.cnet.com/tech/mobile/best-noise-canceling-headphones",
+        "https://global.v2ex.co/t/1133369"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Apple AirPods Pro 3",
+      "brand": "Apple",
+      "price": 1899.0,
+      "currency": "CNY",
+      "band": "1580-2220",
+      "scenario": [
+        "通勤",
+        "降噪",
+        "通话"
+      ],
+      "sources": [
+        "https://mashable.com/roundup/best-noise-cancelling-headphones-2026-expert-tested",
+        "https://www.techcityng.com/best-noise-cancelling-headphones-review-top-picks-2026-guide"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Apple AirPods 4 (ANC)",
+      "brand": "Apple",
+      "price": 1399.0,
+      "currency": "CNY",
+      "band": "940-1580",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://www.dazhe.com/deals/34621.html"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Sennheiser Momentum 5",
+      "brand": "Sennheiser",
+      "price": 2999.0,
+      "currency": "CNY",
+      "band": "2860-3500",
+      "scenario": [
+        "音质",
+        "通勤"
+      ],
+      "sources": [
+        "https://www.cnet.com/tech/mobile/best-noise-canceling-headphones"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Sennheiser Momentum 4",
+      "brand": "Sennheiser",
+      "price": 1999.0,
+      "currency": "CNY",
+      "band": "1580-2220",
+      "scenario": [
+        "音质",
+        "通勤"
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Ob_AqVFo_mI"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Sennheiser ACCENTUM Plus",
+      "brand": "Sennheiser",
+      "price": 1299.0,
+      "currency": "CNY",
+      "band": "940-1580",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "JBL Tour Pro 3",
+      "brand": "JBL",
+      "price": 1999.0,
+      "currency": "CNY",
+      "band": "1580-2220",
+      "scenario": [
+        "通勤",
+        "通话"
+      ],
+      "sources": [
+        "https://www.crutchfield.com/learn/best-noise-canceling-headphones.html"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "JBL Tune 770NC",
+      "brand": "JBL",
+      "price": 599.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://chinapp.com/best/jiangzaoerji.html"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "漫步者 W820NB",
+      "brand": "漫步者",
+      "price": 399.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.maigoo.com/maigoo/6481jzej_index.html"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "漫步者 NeoBuds Pro 3",
+      "brand": "漫步者",
+      "price": 999.0,
+      "currency": "CNY",
+      "band": "940-1580",
+      "scenario": [
+        "通勤",
+        "音质"
+      ],
+      "sources": [
+        "https://www.znds.com/forum.php?mod=viewthread&tid=1265726"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "华为 FreeBuds Pro 4",
+      "brand": "华为",
+      "price": 1499.0,
+      "currency": "CNY",
+      "band": "940-1580",
+      "scenario": [
+        "通勤",
+        "通话"
+      ],
+      "sources": [
+        "https://chinapp.com/best/jiangzaoerji.html"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "华为 FreeBuds 6i",
+      "brand": "华为",
+      "price": 499.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://www.maigoo.com/maigoo/6481jzej_index.html"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "小米 Buds 5 Pro",
+      "brand": "小米",
+      "price": 999.0,
+      "currency": "CNY",
+      "band": "940-1580",
+      "scenario": [
+        "通勤",
+        "音质"
+      ],
+      "sources": [
+        "https://www.smzdm.com/"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Beats Studio Pro",
+      "brand": "Beats",
+      "price": 2299.0,
+      "currency": "CNY",
+      "band": "2220-2860",
+      "scenario": [
+        "通勤",
+        "通话"
+      ],
+      "sources": [
+        "https://www.maigoo.com/maigoo/6481jzej_index.html"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Nothing Headphone (1)",
+      "brand": "Nothing",
+      "price": 1999.0,
+      "currency": "CNY",
+      "band": "1580-2220",
+      "scenario": [
+        "通勤",
+        "音质"
+      ],
+      "sources": [
+        "https://www.rollingstone.com/product-recommendations/tech/best-noise-canceling-headphones-1235398146"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Bowers & Wilkins Px7 S3",
+      "brand": "B&W",
+      "price": 2999.0,
+      "currency": "CNY",
+      "band": "2860-3500",
+      "scenario": [
+        "音质",
+        "通勤"
+      ],
+      "sources": [
+        "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "Beyerdynamic Aventho 300",
+      "brand": "Beyerdynamic",
+      "price": 2699.0,
+      "currency": "CNY",
+      "band": "2220-2860",
+      "scenario": [
+        "音质",
+        "通勤"
+      ],
+      "sources": [
+        "https://www.techradar.com/au/news/audio/portable-audio/best-noise-cancelling-headphones-1280490"
+      ],
+      "notes": "",
+      "round": 1
+    },
+    {
+      "model": "iQOO TWS 5",
+      "brand": "vivo",
+      "price": 399.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "游戏",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.bs178.com/s-1-b8d746bd0361ee93"
+      ],
+      "notes": "60dB 降噪，42ms 游戏延迟",
+      "round": 2
+    },
+    {
+      "model": "雷蛇 战锤狂鲨 V2",
+      "brand": "Razer",
+      "price": 835.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "游戏"
+      ],
+      "sources": [
+        "https://www.ithome.com/0/568/850.htm"
+      ],
+      "notes": "60ms 低延迟，RGB",
+      "round": 2
+    },
+    {
+      "model": "荣耀 MOECEN Earbuds X3",
+      "brand": "荣耀",
+      "price": 239.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://news.mydrivers.com/1/862/862315.htm"
+      ],
+      "notes": "百元级",
+      "round": 2
+    },
+    {
+      "model": "荣耀亲选 Wingcloud X5s Pro",
+      "brand": "荣耀",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://club.honor.com/cn/thread-27794827-1-1.html"
+      ],
+      "notes": "待核价",
+      "round": 2
+    },
+    {
+      "model": "OPPO Enco Free4",
+      "brand": "OPPO",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://v2ex.com/t/1135113"
+      ],
+      "notes": "V2EX 用户推荐，待核价",
+      "round": 2
+    },
+    {
+      "model": "Anker Soundcore Liberty 4 NC",
+      "brand": "Anker",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.accio.com/plp/anker-liberty-4-nc"
+      ],
+      "notes": "ANC 3.0，待核价",
+      "round": 2
+    },
+    {
+      "model": "EarFun Tune Pro",
+      "brand": "EarFun",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://www.ssxjd.com/knowledge/20260510/177841876118103.html"
+      ],
+      "notes": "头戴，续航 120h",
+      "round": 2
+    },
+    {
+      "model": "1MORE EVO",
+      "brand": "1MORE",
+      "price": 999.0,
+      "currency": "CNY",
+      "band": "940-1580",
+      "scenario": [
+        "音质",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.1more.com/product/show-887-1.html"
+      ],
+      "notes": "42dB 圈铁",
+      "round": 2
+    },
+    {
+      "model": "Sony WF-1000XM5",
+      "brand": "Sony",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "游戏",
+        "降噪"
+      ],
+      "sources": [
+        "https://www.dazhe.com/deals/417947.html"
+      ],
+      "notes": "游戏延迟 39.7ms，待核价",
+      "round": 2
+    },
+    {
+      "model": "Shokz OpenRun Pro 2",
+      "brand": "韶音",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "游戏",
+        "运动"
+      ],
+      "sources": [
+        "https://www.dazhe.com/deals/215325.html"
+      ],
+      "notes": "骨传导，延迟 72ms",
+      "round": 2
+    },
+    {
+      "model": "HIK X3S",
+      "brand": "HIK",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "游戏"
+      ],
+      "sources": [
+        "http://club.qingdaonews.com/touch/show_1029_3882305_1_0.htm"
+      ],
+      "notes": "游戏低延迟，待核价",
+      "round": 2
+    },
+    {
+      "model": "红米 Buds6 活力版",
+      "brand": "小米",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "通勤"
+      ],
+      "sources": [
+        "https://m.zol.com.cn/article/12518764.html"
+      ],
+      "notes": "百元档，待核价",
+      "round": 3
+    },
+    {
+      "model": "Jabra Elite 65t",
+      "brand": "Jabra",
+      "price": 600.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "通话",
+        "游戏"
+      ],
+      "sources": [
+        "https://global.v2ex.co/t/495626"
+      ],
+      "notes": "V2EX 老帖价格，现价待核",
+      "round": 3
+    },
+    {
+      "model": "1MORE 降噪项圈 Pro",
+      "brand": "1MORE",
+      "price": 500.0,
+      "currency": "CNY",
+      "band": "300-940",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://v2ex.com/t/766140"
+      ],
+      "notes": "V2EX 用户 500 入手",
+      "round": 3
+    },
+    {
+      "model": "Sony WH-1000XM3",
+      "brand": "Sony",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "通勤",
+        "降噪"
+      ],
+      "sources": [
+        "https://v2ex.com/t/766140"
+      ],
+      "notes": "上一代，待核价",
+      "round": 3
+    },
+    {
+      "model": "南卡 Runner Pro 5",
+      "brand": "南卡",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "运动"
+      ],
+      "sources": [
+        "https://m.99xcs.com/tech/3707068.shtml"
+      ],
+      "notes": "骨传导，待核价",
+      "round": 4
+    },
+    {
+      "model": "爱国者 骨传导耳机",
+      "brand": "爱国者",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "运动"
+      ],
+      "sources": [
+        "http://app.myzaker.com/news/article.php?pk=6a8eab491bc8e08320000004"
+      ],
+      "notes": "待核价",
+      "round": 4
+    },
+    {
+      "model": "VIKEN P08",
+      "brand": "VIKEN",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "运动"
+      ],
+      "sources": [
+        "https://wiki.smzdm.com/p/zxmzjwe"
+      ],
+      "notes": "百元骨传导概念，待核价",
+      "round": 4
+    },
+    {
+      "model": "GOODENT H-905",
+      "brand": "GOODENT",
+      "price": null,
+      "currency": "CNY",
+      "band": "",
+      "scenario": [
+        "运动"
+      ],
+      "sources": [
+        "https://bk.taobao.com/k/shuixiaMP3_10079/9ad95e09a1a8fca7473c01ccfad9b1fc.html"
+      ],
+      "notes": "IP67 游泳骨传导，待核价",
+      "round": 4
+    }
+  ]
+}

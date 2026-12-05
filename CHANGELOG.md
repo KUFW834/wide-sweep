@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.0 — 2026-12-05
+
+### 新增
+
+- 社区文件：行为准则（`CODE_OF_CONDUCT.md`）、安全政策（`SECURITY.md`）、支持文档（`SUPPORT.md`）
+- Issue 表单（bug / 功能建议）与 PR 模板，禁用空白 issue
+- Dependabot：GitHub Actions 依赖每周检查
+- Release 工作流：打 `v*` tag 自动构建 `wide-sweep-<tag>.zip` 并发布 Release
+- 仓库 banner（`assets/banner.svg`）与 README 徽章（CI / release / license / discussions）
+- `.editorconfig`、`.gitattributes`
+
+### 变更
+
+- README 增加「反馈与治理」入口，安装命令改为真实仓库地址
+- CHANGELOG 补上 0.1.0 之后的工程提交
+
 ## 0.1.0 — 2026-12-05
 
 首个公开版本。

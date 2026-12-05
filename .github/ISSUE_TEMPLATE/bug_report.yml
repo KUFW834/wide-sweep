@@ -1,0 +1,44 @@
+name: Bug 报告
+description: 技能行为、台账脚本或文档的问题
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请先搜索现有 issue，避免重复；安全问题请走 [SECURITY.md](https://github.com/KUFW834/wide-sweep/blob/main/SECURITY.md)，**不要**公开提交。
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 期望行为 vs 实际行为
+      placeholder: 我问了「推荐XX」，期望它先铺候选池；实际它只比了 3 个型号就下结论。
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 安装方式：DSH / Claude Code / 直接粘贴 prompt-for-ai.md
+        2. 输入的问题：
+        3. 观察到的行为：
+    validations:
+      required: true
+
+  - type: input
+    id: host
+    attributes:
+      label: 宿主与环境
+      description: 例如 DSH 0.2.2 / Claude Code 2.1 / 纯文本粘贴
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关输出（可选）
+      description: 脱敏后的回答片段或脚本报错
+      render: text

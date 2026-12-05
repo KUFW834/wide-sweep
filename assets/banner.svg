@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="wide-sweep — 先铺后收">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+
+  <!-- 候选点：先铺开 -->
+  <g fill="#38bdf8" opacity="0.8">
+    <circle cx="96" cy="92" r="5"/>
+    <circle cx="140" cy="150" r="5"/>
+    <circle cx="86" cy="196" r="5"/>
+    <circle cx="150" cy="240" r="5"/>
+    <circle cx="170" cy="112" r="5"/>
+    <circle cx="182" cy="212" r="5"/>
+  </g>
+
+  <!-- 汇聚线 -->
+  <g stroke="#334155" stroke-width="1.6" opacity="0.9">
+    <line x1="100" y1="94" x2="290" y2="168"/>
+    <line x1="144" y1="152" x2="290" y2="168"/>
+    <line x1="90" y1="196" x2="290" y2="168"/>
+    <line x1="154" y1="238" x2="290" y2="168"/>
+    <line x1="174" y1="114" x2="290" y2="168"/>
+    <line x1="186" y1="210" x2="290" y2="168"/>
+  </g>
+
+  <!-- 饱和点：收敛 -->
+  <circle cx="290" cy="168" r="12" fill="url(#accent)"/>
+  <circle cx="290" cy="168" r="24" fill="none" stroke="url(#accent)" stroke-width="1.5" opacity="0.5"/>
+  <line x1="314" y1="168" x2="382" y2="168" stroke="#475569" stroke-width="1.6" stroke-dasharray="6 6"/>
+
+  <text x="420" y="152" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="58" font-weight="700" fill="#e5e7eb">wide-sweep</text>
+  <text x="422" y="196" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="22" fill="#94a3b8">先铺后收 · breadth-first agent skill</text>
+  <text x="422" y="238" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="16" fill="#64748b">enumerate · fill gaps · converge when saturated</text>
+
+  <g fill="#1f2937">
+    <rect x="420" y="256" width="150" height="28" rx="14"/>
+    <rect x="582" y="256" width="128" height="28" rx="14"/>
+    <rect x="722" y="256" width="110" height="28" rx="14"/>
+  </g>
+  <g fill="#cbd5e1" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+    <text x="438" y="275">agent skills</text>
+    <text x="600" y="275">product research</text>
+    <text x="740" y="275">MIT</text>
+  </g>
+</svg>

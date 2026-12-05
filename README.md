@@ -1,5 +1,12 @@
 # 先铺后收 · wide-sweep
 
+![wide-sweep banner](assets/banner.svg)
+
+[![tests](https://github.com/KUFW834/wide-sweep/actions/workflows/test.yml/badge.svg)](https://github.com/KUFW834/wide-sweep/actions/workflows/test.yml)
+[![release](https://img.shields.io/github/v/release/KUFW834/wide-sweep?label=release)](https://github.com/KUFW834/wide-sweep/releases)
+[![license](https://img.shields.io/github/license/KUFW834/wide-sweep)](LICENSE)
+[![discussions](https://img.shields.io/github/discussions/KUFW834/wide-sweep?label=discussions)](https://github.com/KUFW834/wide-sweep/discussions)
+
 > 让 AI 先把可能的答案铺满，再下结论——而不是抓到第一轮结果就死磕。
 >
 > An agent skill that stops the model from treating its first search results as the whole answer.
@@ -33,7 +40,7 @@
 **方式二：装成技能**
 
 ```bash
-git clone https://github.com/<your-name>/wide-sweep.git
+git clone https://github.com/KUFW834/wide-sweep.git
 cp -r wide-sweep/skills/wide-sweep ~/.dsh/skills/            # DeepSeek Harness
 cp -r wide-sweep/skills/product-research ~/.dsh/skills/      # 购物特化版
 # Claude Code 用 ~/.claude/skills/，Codex 用 ~/.codex/skills/，OpenCode 用 ~/.config/opencode/skills/
@@ -64,7 +71,18 @@ wide-sweep/
 │   ├── nc-headphones-ledger.json （真实跑过的 43 型号台账）
 │   └── output-sample.md          （按模板产出的报告示例）
 ├── tests/test_ledger.py
-├── .github/workflows/test.yml
+├── assets/banner.svg
+├── .github/
+│   ├── workflows/test.yml        （CI：push / PR 跑测试）
+│   ├── workflows/release.yml     （打 tag 自动构建 zip + 发布 Release）
+│   ├── ISSUE_TEMPLATE/           （bug / 功能建议表单）
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── dependabot.yml
+├── CODE_OF_CONDUCT.md
+├── SECURITY.md
+├── SUPPORT.md
+├── CONTRIBUTING.md
+├── CHANGELOG.md
 ├── Makefile
 └── LICENSE
 ```
@@ -131,6 +149,20 @@ python3 -m unittest discover -s tests -v
 ## 贡献
 
 欢迎加新的任务类型、搜索角度和真实案例。见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 反馈与治理
+
+| 想做什么 | 去哪里 |
+|---|---|
+| 问用法、讨论方法 | [Discussions](https://github.com/KUFW834/wide-sweep/discussions) |
+| 报可复现的 bug | [新建 issue](https://github.com/KUFW834/wide-sweep/issues/new/choose)（表单会引导） |
+| 提功能建议 | 同上，选「功能建议」 |
+| 报安全漏洞 | [SECURITY.md](SECURITY.md)：走私密通告，不要公开提交 |
+| 参与贡献 | [CONTRIBUTING.md](CONTRIBUTING.md)，一个 PR 一件事 |
+| 行为准则 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
+| 版本变化 | [CHANGELOG.md](CHANGELOG.md) / [Releases](https://github.com/KUFW834/wide-sweep/releases) |
+
+维护者利用业余时间处理，尽力而为，没有 SLA。安全问题优先响应。
 
 ## License
 

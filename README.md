@@ -112,7 +112,7 @@ make test
 python3 -m unittest discover -s tests -v
 ```
 
-覆盖：价位分档、型号去重、饱和判定、CLI 冒烟、技能 frontmatter 合法性；兼容 Python 3.9–3.12。
+覆盖：价位分档、型号去重、饱和判定、CLI 冒烟、技能 frontmatter 合法性；兼容 Python 3.9–3.13；CI 覆盖 3.12 / 3.13。
 
 ## 设计取舍
 

@@ -17,7 +17,6 @@
 - `prompt-for-ai.md`：单文件版规则，无需安装即可喂给任意 AI
 - `examples/`：真实跑过的降噪耳机台账（43 型号 / 26 品牌 / 4 轮）与输出示例
 - 测试：价位分档、型号去重、饱和判定、CLI 冒烟、技能 frontmatter
-- GitHub Actions：Python 3.9 / 3.12
 
 ### 设计说明
 
